@@ -1,5 +1,8 @@
 # jev-toolkit
 
+> **Archived.** This repository is no longer maintained and has known bugs. Each tool now lives in its own repository:
+> [usage](https://github.com/Wrenik/Jev-toolkit-usage) · [compiler](https://github.com/Wrenik/Jev-toolkit-Compiler) · [monitor](https://github.com/Wrenik/Jev-toolkit-Monitor) · [scanner](https://github.com/Wrenik/Jev-toolkit-Scanner) · [fact check](https://github.com/Wrenik/Jev-toolkit-FactCheck) · [sources](https://github.com/Wrenik/Jev-toolkit-Sources)
+
 Small tools that put a **judgement model** next to a generative LLM. The LLM writes; the judgement model answers typed questions (yes/no, pick one, rate on a scale) with probabilities; ordinary code acts on those answers. The first judge supported is [TypeSafe Jev](https://docs.typesafe.ai).
 
 ## About this project
